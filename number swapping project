@@ -1,0 +1,19 @@
+# Initial values
+x = 5
+y = 9
+z = 1
+
+# Compare and swap values
+if x > y:
+    x, y = y, x   # swap x and y
+
+if x > z:
+    x, z = z, x   # swap x and z
+
+if y > z:
+    y, z = z, y   # swap y and z
+
+# Print updated values
+print("x =", x)
+print("y =", y)
+print("z =", z)
